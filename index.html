@@ -51,6 +51,8 @@ h2{font-size:clamp(34px,3.75vw,54px)}
 .logo-if i{display:block;font:600 12px/1.25 var(--sans);letter-spacing:.34em;color:var(--ouro-escuro);font-style:normal;margin-top:2px}
 .logo-if small{display:block;font:600 7.5px/1.2 var(--sans);letter-spacing:.12em;color:var(--texto)}
 .logo-porto{padding-left:clamp(18px,3vw,44px);border-left:1px solid var(--linha)}
+.logo-porto img{display:block;height:48px;width:auto}
+.rodape .logo-porto img{height:42px}
 .logo-porto b{display:block;font:700 31px/1 var(--sans);letter-spacing:-.04em;color:#1868f2}
 .logo-porto span{display:flex;justify-content:space-between;gap:18px;font-size:14px;font-weight:700;letter-spacing:.05em;color:#1868f2;margin-top:4px}
 .logo-porto em{font-style:normal;font-weight:500;color:#85878a}
@@ -62,7 +64,7 @@ h2{font-size:clamp(34px,3.75vw,54px)}
 .topo .btn,.logo-if b,.logo-if i,.logo-if small{white-space:nowrap}
 .logo-if{flex:none}
 .logo-novo{flex:none;display:block}
-.logo-novo img{display:block;height:84px;width:auto}
+.logo-novo img{display:block;height:64px;width:auto}
 
 /* banner */
 .hero{position:relative;background:linear-gradient(115deg,var(--azul-escuro) 0,var(--azul) 55%,#0e2c52 100%);color:#fff;min-height:640px;display:flex;align-items:center;overflow:hidden}
@@ -93,17 +95,20 @@ ul{list-style:none;padding:0}
 .card p{font-size:16px;line-height:1.55;color:var(--texto);margin-bottom:24px}
 
 /* seguros */
-.seguros{background:var(--azul);color:#e6eaf0;display:grid;grid-template-columns:44% 1fr;align-items:center;gap:48px;padding:var(--sec) var(--gutter)}
-.seguros .rotulo,.hero .rotulo,.vid-painel .rotulo{color:var(--ouro-txt)}
-.seguros h2{color:#fff;margin:14px 0 18px}
-.seguros p{font-size:17.5px;line-height:1.55;max-width:520px;margin-bottom:30px}
-.cats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px clamp(10px,1.4vw,20px)}
-.cats li{text-align:center;font-size:15px;color:#e6eaf0}
-.cats .caixa{display:flex;align-items:center;justify-content:center;width:84px;height:80px;margin:0 auto 12px;border:1.5px solid rgba(235,192,98,.55);border-radius:16px;color:var(--ouro-txt);background:rgba(255,255,255,.03)}
-.cats .ic{font-size:38px}
+.seguros{padding:var(--sec) var(--gutter);background:var(--creme2)}
+.seg-painel{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px 64px;padding:clamp(40px,5vw,72px) clamp(28px,5vw,80px);border-radius:28px;background:linear-gradient(120deg,#f6e7c4 0,#efd8a4 55%,#e7c985 100%);color:var(--tinta)}
+.seg-painel::before,.seg-painel::after{content:"";position:absolute;border:1px solid rgba(158,111,23,.25);border-radius:50%;pointer-events:none}
+.seg-painel::before{width:420px;aspect-ratio:1;right:-120px;top:-180px}
+.seg-painel::after{width:620px;aspect-ratio:1;right:-260px;top:-260px}
+.seg-painel>*{position:relative}
+.seg-painel h2{margin:14px 0 18px;max-width:640px}
+.seg-painel p{font-size:18px;line-height:1.6;max-width:600px;color:#2c3748}
+.seguros .rotulo{color:var(--ouro-escuro)}
+.btn-azul{background:var(--azul);color:#fff;box-shadow:0 12px 28px rgba(6,26,51,.22)}
+.btn-azul:hover{filter:brightness(1.25)}
 
 /* consultivo */
-.consultivo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);padding:var(--sec) var(--gutter);align-items:center}
+.consultivo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);padding:var(--sec) var(--gutter);align-items:center;background:var(--creme2)}
 .consult-arte{position:relative;overflow:hidden;aspect-ratio:4/5;max-width:470px;width:100%;border-radius:26px;background:radial-gradient(circle at 70% 25%,#173a66 0,var(--azul) 45%,var(--azul-escuro) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;text-align:center;color:#fff;padding:40px}
 .consult-arte::before,.consult-arte::after{content:"";position:absolute;border:1px solid rgba(235,192,98,.28);border-radius:50%}
 .consult-arte::before{width:78%;aspect-ratio:1;left:11%;top:11%}
@@ -121,7 +126,7 @@ ul{list-style:none;padding:0}
 .etapas b{display:block;font-weight:800}
 
 /* por que */
-.porque{background:var(--creme2);display:grid;grid-template-columns:400px 1fr;gap:56px;padding:var(--sec) var(--gutter)}
+.porque{background:var(--creme);display:grid;grid-template-columns:400px 1fr;gap:56px;padding:var(--sec) var(--gutter)}
 .porque h2{font-size:clamp(32px,3vw,44px);margin:14px 0 18px}
 .porque>div>p{font-size:16.5px;line-height:1.6;max-width:400px}
 .motivos{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -131,7 +136,7 @@ ul{list-style:none;padding:0}
 .motivos p{font-size:14.5px;line-height:1.55;color:var(--suave)}
 
 /* vídeo */
-.video{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:center;background:var(--creme);padding:var(--sec) var(--gutter)}
+.video{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:center;background:var(--creme2);padding:var(--sec) var(--gutter)}
 .vid-painel{background:linear-gradient(135deg,#0e2c52,var(--azul-escuro));color:#fff;padding:40px;border-radius:26px;position:relative;box-shadow:0 20px 50px rgba(6,26,51,.18)}
 .vid-painel .rotulo{color:var(--ouro-txt)}
 .vid-painel h2{color:#fff;font-size:clamp(32px,3.2vw,46px);margin:14px 0 24px}
@@ -154,7 +159,7 @@ ul{list-style:none;padding:0}
 .vid-nota{margin-top:20px;font-size:14.5px;font-weight:600;color:var(--tinta)}
 
 /* sobre */
-.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(48px,6.5vw,104px);align-items:center;padding:var(--sec) var(--gutter);background:var(--creme2)}
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(48px,6.5vw,104px);align-items:center;padding:var(--sec) var(--gutter);background:var(--creme)}
 .sobre-foto{position:relative;margin-right:24px}
 .sobre-foto::before{content:"";position:absolute;inset:26px -24px -24px 26px;border:1.5px solid var(--ouro-linha);border-radius:26px}
 .sobre-foto .foto{aspect-ratio:4/5;border-radius:26px}
@@ -163,11 +168,8 @@ ul{list-style:none;padding:0}
 .sobre-selo b{font:500 46px/1 var(--serif);color:var(--ouro-txt)}
 .sobre-txt h2{font-size:clamp(36px,3.6vw,52px);margin:12px 0 22px}
 .sobre-lead{font:400 clamp(21px,1.75vw,25px)/1.4 var(--serif);color:var(--tinta);margin-bottom:16px}
-.sobre-txt>p:not(.sobre-lead){font-size:17px;line-height:1.65;max-width:640px}
-.premio{display:flex;align-items:center;gap:18px;margin:28px 0;padding:18px 22px;border-left:3px solid var(--ouro2);border-radius:12px;background:#fff;max-width:640px}
-.premio .ic{flex:none;font-size:38px;color:var(--ouro-escuro)}
-.premio b{display:block;font-size:17px;font-weight:800;color:var(--tinta)}
-.premio span{font-size:14.5px;line-height:1.4}
+.sobre-txt>p:not(.sobre-lead){font-size:17px;line-height:1.65;max-width:640px;margin-bottom:14px}
+.sobre-txt .difs{margin-top:32px}
 .difs{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;max-width:640px;margin-bottom:34px}
 .difs li{display:flex;align-items:center;gap:14px;font-size:15.5px;color:var(--tinta);font-weight:700}
 .difs .circ{display:flex;align-items:center;justify-content:center;flex:none;width:46px;height:46px;border:1.5px solid var(--ouro-linha);border-radius:50%;color:var(--ouro-escuro)}
@@ -190,7 +192,7 @@ ul{list-style:none;padding:0}
 .aceite input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--ouro2)}
 .aceite a{text-decoration:underline}
 .form-erro{margin-top:10px;min-height:20px;font-size:14px;font-weight:700;color:#f3c37a}
-.citacao{background:var(--creme);padding:56px clamp(32px,5vw,88px);display:flex;flex-direction:column;justify-content:center}
+.citacao{background:var(--creme2);padding:56px clamp(32px,5vw,88px);display:flex;flex-direction:column;justify-content:center}
 .citacao>svg{width:56px;height:44px;color:var(--ouro2);margin-bottom:20px}
 .citacao p{font:400 clamp(30px,2.9vw,44px)/1.18 var(--serif);color:var(--tinta);max-width:460px}
 .citacao hr{width:64px;height:4px;margin:28px 0 0;border:0;background:var(--ouro2)}
@@ -199,7 +201,7 @@ ul{list-style:none;padding:0}
 .btn-linha{background:transparent;color:var(--tinta);border:1.5px solid var(--tinta)}
 
 /* perguntas */
-.faq{display:grid;grid-template-columns:320px 1fr;gap:0 56px;padding:var(--sec) var(--gutter);background:var(--creme2)}
+.faq{display:grid;grid-template-columns:320px 1fr;gap:0 56px;padding:var(--sec) var(--gutter);background:var(--creme)}
 .faq h2{font-size:clamp(34px,3vw,46px);margin-top:14px}
 .faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .faq-col{padding-left:30px;border-left:1px solid var(--linha)}
@@ -209,13 +211,13 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";flex:none;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--ouro-linha);border-radius:50%;color:var(--ouro-escuro);font-size:18px;font-weight:500;line-height:1}
 details[open] summary::after{content:"−"}
 details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
-.aviso{grid-column:2;margin:32px 0 0 30px;padding:20px 24px;background:var(--creme);border-radius:10px;font-size:13.5px;line-height:1.5}
+.aviso{grid-column:2;margin:32px 0 0 30px;padding:20px 24px;background:var(--creme2);border-radius:10px;font-size:13.5px;line-height:1.5}
 .aviso b{display:block;color:var(--tinta);margin-bottom:2px}
 
 /* rodapé */
 .rodape{background:var(--azul-escuro);color:#dfe4ec;padding:56px var(--gutter) 32px}
 .rod-topo{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:22px 28px;padding-bottom:30px;border-bottom:1px solid rgba(235,192,98,.25)}
-.rodape .logo-novo img{height:66px}
+.rodape .logo-novo img{height:52px}
 .rodape .logo-if b{color:#fff}
 .rodape .logo-if i{color:#e9e4da}
 .rodape .logo-if small{color:#d8d3c9}
@@ -230,7 +232,8 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
 
 /* telas médias */
 @media (max-width:1320px){
-  .logo-novo img{height:72px}
+  .logo-novo img{height:58px}
+  .topo .logo-porto img{height:44px}
   .porque{grid-template-columns:1fr;gap:40px}
   .faq{grid-template-columns:1fr}
   .faq h2{margin-bottom:24px}
@@ -257,7 +260,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .cards{grid-template-columns:1fr}
   .card{grid-template-columns:42% 1fr}
   .card .foto{height:auto;min-height:280px}
-  .seguros{grid-template-columns:1fr;gap:40px}
+  .seg-painel{grid-template-columns:1fr;gap:28px}
   .consultivo{grid-template-columns:1fr;gap:40px}
   .consult-arte{aspect-ratio:4/5;max-width:420px}
   .video{grid-template-columns:1fr}
@@ -283,10 +286,19 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .logo-if b{font-size:22px}
   .logo-if i{font-size:9.5px}
   .logo-if small{font-size:6px}
-  .topo .logo-porto{display:none}
+  .topo{gap:10px}
+  .topo .logos{gap:14px}
+  .topo .logo-novo img{height:44px}
+  .topo .logo-porto{padding-left:14px}
+  .topo .logo-porto img{height:38px}
+  .topo .menu .btn{flex:none;width:48px;min-height:48px;padding:0;gap:0;font-size:0;border-radius:50%}
+  .topo .menu .btn .ic{font-size:24px}
+  .rod-links a{padding:10px 0}
+  .rod-links{gap:0 24px}
+  .rod-acoes>a:not(.btn){display:grid;place-items:center;width:44px;height:44px}
   .logo-novo img{height:58px}
   .topo .btn{min-height:46px;padding:0 18px;font-size:14px}
-  .btn{padding:0 22px;text-align:center}
+  .btn{padding:0 18px;text-align:center;font-size:15px;gap:10px}
   .hero p{font-size:16.5px}
   .hero-btns .btn{width:100%}
   .selos{display:grid;grid-template-columns:1fr 1fr}
@@ -299,7 +311,9 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .motivos li{border-left:0;padding:0}
   .vid-capa{aspect-ratio:4/3}
   .comp th{padding:12px 14px}
-  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 8px}
+  .seg-painel .btn{width:100%}
+  .seg-painel::before{width:260px;right:-110px;top:-120px}
+  .seg-painel::after{width:380px;right:-190px;top:-170px}
   .etapas{grid-template-columns:1fr;gap:12px;margin:22px 0 26px}
   .etapas li{display:grid;grid-template-columns:56px 1fr;column-gap:16px;align-items:center;font-size:15.5px}
   .etapas .circ{grid-row:span 2;width:56px;height:56px;margin:0}
@@ -310,13 +324,16 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .sobre-selo b{font-size:38px}
   .difs{grid-template-columns:1fr;gap:14px}
   .citacao p{font-size:30px}
-  .motivos{grid-template-columns:1fr 1fr;row-gap:24px}
+  .motivos{grid-template-columns:1fr 1fr;gap:28px 20px}
   .vid-marca{position:static;margin-top:12px;margin-bottom:12px}
   .vid-capa .btn{padding:0 18px;min-height:48px;font-size:14px}
   .comp td{padding:10px 12px;font-size:14px}
   .form-grid{grid-template-columns:1fr}
   .form-box .btn{width:100%;padding:0 14px}
-  .rod-topo .logos{flex-wrap:wrap}
+  .rod-topo .logos{flex-wrap:nowrap;gap:18px}
+  .rodape .logo-novo img{height:40px}
+  .rodape .logo-porto{padding-left:18px}
+  .rodape .logo-porto img{height:32px}
   .rod-acoes{flex-wrap:wrap}
 }
 </style>
@@ -355,9 +372,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
 <header class="topo">
   <div class="logos">
     <a class="logo-novo" href="#inicio"><img src="assets/logo-infoco.png" alt="In Foco Soluções — Consórcios e Seguros" width="464" height="180"></a>
-    <div class="logo-porto" aria-label="Porto Bank Consórcio e Porto Seguros">
-      <b>PortoBank</b><span>Consórcio <em>Seguros</em></span>
-    </div>
+    <div class="logo-porto"><img src="assets/logo-portobank.png" alt="Porto Bank" width="412" height="160"></div>
   </div>
   <nav class="menu" aria-label="Principal">
     <a href="#solucoes">Imóveis</a>
@@ -365,7 +380,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
     <a href="#seguros">Seguros</a>
     <a href="#sobre">Sobre</a>
     <a href="#contato">Contato</a>
-    <a class="btn btn-menor" href="https://wa.me/5531971500909" target="_blank" rel="noopener"><svg class="ic"><use href="#whats"/></svg>Falar agora</a>
+    <a class="btn btn-menor" href="https://wa.me/5531971500909" target="_blank" rel="noopener" aria-label="Falar agora no WhatsApp"><svg class="ic"><use href="#whats"/></svg>Falar agora</a>
   </nav>
 </header>
 
@@ -384,7 +399,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
     <ul class="selos">
       <li><svg class="ic"><use href="#barras"/></svg>Sem juros<br>de financiamento</li>
       <li><svg class="ic"><use href="#escudo"/></svg>Atendimento<br>especializado</li>
-      <li><svg class="ic"><use href="#pessoas"/></svg>Parceria com<br>administradora de referência</li>
+      <li><svg class="ic"><use href="#pessoas"/></svg>Representante autorizado<br>Porto Bank</li>
       <li><svg class="ic"><use href="#diamante"/></svg>Mais de 16 anos<br>de experiência</li>
     </ul>
   </div>
@@ -397,7 +412,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   </div>
   <div class="cards">
     <article class="card">
-      <div class="foto"><span>Foto do imóvel (imovel.jpg)</span><img src="fotos/imovel.jpg" alt="Casa térrea ao entardecer" onerror="this.remove()" style="object-position:58% 62%"></div>
+      <div class="foto"><span>Foto do imóvel (imovel.jpg)</span><img loading="lazy" decoding="async" src="fotos/imovel.jpg" alt="Casa térrea ao entardecer" onerror="this.remove()" style="object-position:58% 62%"></div>
       <div class="card-txt">
         <h3>Consórcio<br>de imóveis</h3>
         <p>Planeje a compra da casa própria, de um imóvel maior ou de um patrimônio para investir.</p>
@@ -405,7 +420,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
       </div>
     </article>
     <article class="card">
-      <div class="foto"><span>Foto do veículo (veiculo.jpg)</span><img src="fotos/veiculo.jpg" alt="Carro SUV ao entardecer" onerror="this.remove()" style="object-position:55% 64%"></div>
+      <div class="foto"><span>Foto do veículo (veiculo.jpg)</span><img loading="lazy" decoding="async" src="fotos/veiculo.jpg" alt="Carro SUV ao entardecer" onerror="this.remove()" style="object-position:55% 64%"></div>
       <div class="card-txt">
         <h3>Consórcio<br>de veículos</h3>
         <p>Organize a compra ou troca do seu carro, moto ou veículo pesado com planejamento e parcelas adequadas ao seu orçamento.</p>
@@ -415,28 +430,11 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   </div>
 </section>
 
-<section class="seguros" id="seguros">
-  <div>
-    <div class="rotulo">Também podemos te ajudar com</div>
-    <h2>Seguros para o que <br>mais importa.</h2>
-    <p>Proteja seu patrimônio, sua família e seus planos com soluções de seguros adequadas às suas necessidades.</p>
-    <a class="btn btn-menor" href="#contato" data-interesse="Seguro">Conhecer seguros<svg class="ic"><use href="#seta"/></svg></a>
-  </div>
-  <ul class="cats">
-    <li><span class="caixa"><svg class="ic"><use href="#carro"/></svg></span>Auto</li>
-    <li><span class="caixa"><svg class="ic"><use href="#casa"/></svg></span>Residencial</li>
-    <li><span class="caixa"><svg class="ic"><use href="#coracao"/></svg></span>Vida</li>
-    <li><span class="caixa"><svg class="ic"><use href="#aviao"/></svg></span>Viagem</li>
-    <li><span class="caixa"><svg class="ic"><use href="#predio"/></svg></span>Empresarial</li>
-    <li><span class="caixa"><svg class="ic"><use href="#pessoa"/></svg></span>Outros</li>
-  </ul>
-</section>
-
 <section class="consultivo">
   <div class="consult-arte">
     <img class="marca" src="assets/logo-icone.png" alt="">
     <p>Atendimento consultivo<small>do primeiro contato à sua conquista</small></p>
-    <img class="consult-foto" src="fotos/consultivo.jpg" alt="Angela Magalhães com o troféu Porto Elite Consórcio" onerror="this.remove()">
+    <img loading="lazy" decoding="async" class="consult-foto" src="fotos/consultivo.jpg" alt="Angela Magalhães com o troféu Porto Elite Consórcio" onerror="this.remove()">
   </div>
   <div>
     <div class="rotulo">Mais do que uma simulação</div>
@@ -473,7 +471,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
     <div class="vid-marca">Porto<small>Consórcio</small></div>
     <div class="foto vid-capa">
       <span>Capa do vídeo (video.jpg)</span>
-      <img src="fotos/video.jpg" alt="" onerror="this.remove()" style="object-position:center 30%">
+      <img loading="lazy" decoding="async" src="fotos/video.jpg" alt="" onerror="this.remove()" style="object-position:center 30%">
       <a class="vid-play" href="https://www.youtube.com/watch?v=Z7IS2wX0rfg" target="_blank" rel="noopener" aria-label="Assistir ao vídeo aqui na página" data-video="Z7IS2wX0rfg"><svg class="ic"><use href="#play"/></svg></a>
       <a class="btn btn-menor" href="https://www.youtube.com/watch?v=Z7IS2wX0rfg" target="_blank" rel="noopener"><svg class="ic"><use href="#yt"/></svg>Assistir no YouTube<svg class="ic"><use href="#seta"/></svg></a>
     </div>
@@ -495,15 +493,16 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
 
 <section class="sobre" id="sobre">
   <div class="sobre-foto">
-    <div class="foto"><span>Foto da Angela (sobre.jpg)</span><img src="fotos/sobre.jpg" alt="Angela Magalhães, fundadora e CEO da In Foco Soluções" onerror="this.remove()"></div>
+    <div class="foto"><span>Foto da Angela (sobre.jpg)</span><img loading="lazy" decoding="async" src="fotos/sobre.jpg" alt="Angela Magalhães, fundadora e CEO da In Foco Soluções" onerror="this.remove()"></div>
     <p class="sobre-selo"><b>16+</b><span>anos de experiência em consórcios e seguros</span></p>
   </div>
   <div class="sobre-txt">
     <div class="rotulo">Sobre Angela Magalhães</div>
     <h2>Ao seu lado em cada etapa <br>da sua conquista.</h2>
     <p class="sobre-lead">A In Foco Soluções une atendimento próximo e conhecimento do mercado de consórcios e seguros para ajudar você a tomar decisões com mais segurança.</p>
-    <p>Angela Magalhães é fundadora e CEO da In Foco Soluções, com mais de 16 anos de experiência no segmento. Sua trajetória inclui reconhecimento profissional Porto Elite Blue, relacionado ao desempenho comercial.</p>
-    <div class="premio"><svg class="ic"><use href="#diamante"/></svg><div><b>Porto Elite Blue</b><span>Reconhecimento profissional relacionado ao desempenho comercial</span></div></div>
+    <p>Angela Magalhães é fundadora e CEO da In Foco Soluções, com mais de 16 anos de experiência no mercado de consórcios.</p>
+    <p>Fundou a In Foco para colocar seu conhecimento e sua experiência a serviço de famílias que desejam realizar o sonho da casa própria, ampliar e proteger seu patrimônio.</p>
+    <p>À frente da empresa, valoriza a escuta, a orientação clara e o acompanhamento próximo em cada etapa, ajudando cada cliente a construir um planejamento que respeite sua realidade e seus objetivos.</p>
     <ul class="difs">
       <li><span class="circ"><svg class="ic"><use href="#atend"/></svg></span>Atendimento personalizado</li>
       <li><span class="circ"><svg class="ic"><use href="#transp"/></svg></span>Transparência na informação</li>
@@ -573,15 +572,24 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   <p class="aviso"><b>Aviso importante</b>As informações apresentadas têm caráter informativo. As condições, taxas, reajustes, modalidades de lance, contemplação e utilização do crédito estão sujeitas às regras do contrato e ao regulamento de cada grupo, podendo variar conforme o plano contratado. A contemplação ocorre por sorteio ou lance, sem garantia de prazo. Consulte as condições completas antes da contratação.</p>
 </section>
 
+<section class="seguros" id="seguros">
+  <div class="seg-painel">
+    <div>
+      <div class="rotulo">Também podemos te ajudar com</div>
+      <h2>Seguros para o que <br>mais importa.</h2>
+      <p>Proteja seu patrimônio, sua família e seus planos com soluções de seguros adequadas às suas necessidades.</p>
+    </div>
+    <a class="btn btn-azul" href="#contato" data-interesse="Seguro">Conhecer seguros<svg class="ic"><use href="#seta"/></svg></a>
+  </div>
+</section>
+
 </main>
 
 <footer class="rodape">
   <div class="rod-topo">
     <div class="logos">
       <a class="logo-novo" href="#inicio"><img src="assets/logo-infoco-dourado.png" alt="In Foco Soluções — Consórcios e Seguros" width="464" height="180"></a>
-      <div class="logo-porto" aria-label="Porto Bank Consórcio e Porto Seguros">
-        <b>PortoBank</b><span>Consórcio <em>Seguros</em></span>
-      </div>
+      <div class="logo-porto"><img src="assets/logo-portobank-branco.png" alt="Porto Bank" width="412" height="160"></div>
     </div>
     <nav class="rod-links" aria-label="Rodapé">
       <a href="#solucoes">Imóveis</a>
