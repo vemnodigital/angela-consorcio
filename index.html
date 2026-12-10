@@ -68,10 +68,10 @@ h2{font-size:clamp(34px,3.75vw,54px)}
 
 /* banner */
 .hero{position:relative;background:linear-gradient(115deg,var(--azul-escuro) 0,var(--azul) 55%,#0e2c52 100%);color:#fff;min-height:640px;display:flex;align-items:center;overflow:hidden}
-.hero .foto{position:absolute;inset:0;background:#120e0b}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 42% at 18% 100%,rgba(6,26,51,.82) 0,rgba(6,26,51,0) 100%),linear-gradient(90deg,rgba(6,26,51,.94) 0,rgba(6,26,51,.82) 32%,rgba(6,26,51,.35) 50%,rgba(6,26,51,0) 64%)}
+.hero .foto{position:absolute;top:0;bottom:0;right:0;left:34%;background:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 70% 40% at 20% 100%,rgba(6,26,51,.75) 0,rgba(6,26,51,0) 100%),linear-gradient(90deg,rgba(6,26,51,.55) 0,rgba(6,26,51,.4) 45%,rgba(6,26,51,0) 62%)}
 .hero .foto>span{color:#9fb0c6}
-.hero .foto img{object-position:78% 30%}
+.hero .foto img{object-position:57% 22%}
 .hero-in{position:relative;z-index:1;width:100%;padding:52px var(--gutter)}
 .hero h1,.hero p{max-width:600px}
 .hero .rotulo{color:var(--ouro-txt)}
@@ -163,7 +163,7 @@ ul{list-style:none;padding:0}
 .sobre-foto{position:relative;margin-right:24px}
 .sobre-foto::before{content:"";position:absolute;inset:26px -24px -24px 26px;border:1.5px solid var(--ouro-linha);border-radius:26px}
 .sobre-foto .foto{aspect-ratio:4/5;border-radius:26px}
-.sobre-foto .foto img{object-position:50% 12%}
+.sobre-foto .foto img{object-position:50% 38%}
 .sobre-selo{position:absolute;left:-28px;bottom:44px;z-index:2;display:flex;align-items:center;gap:14px;max-width:290px;padding:18px 22px;border-radius:18px;background:var(--azul);color:#ece8e0;font-size:14px;line-height:1.35;box-shadow:0 18px 40px rgba(6,26,51,.28)}
 .sobre-selo b{font:500 46px/1 var(--serif);color:var(--ouro-txt)}
 .sobre-txt h2{font-size:clamp(36px,3.6vw,52px);margin:12px 0 22px}
@@ -248,8 +248,8 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
 }
 @media (max-width:1040px){
   .hero{min-height:0;display:block}
-  .hero .foto{position:relative;inset:auto;width:100%;height:min(108vw,640px);box-shadow:0 5px 0 0 var(--ouro2)}
-  .hero .foto img{object-position:84% 30%}
+  .hero .foto{position:relative;inset:auto;left:auto;width:100%;height:min(108vw,640px);box-shadow:0 5px 0 0 var(--ouro2);-webkit-mask-image:none;mask-image:none}
+  .hero .foto img{object-position:50% 14%}
   .hero::after{display:none}
   .hero .foto>span{display:none}
   .hero-in{padding:48px var(--gutter) 56px}
@@ -387,7 +387,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
 <main id="inicio">
 
 <section class="hero">
-  <div class="foto"><span>Foto do banner (hero.jpg)</span><img src="fotos/hero.jpg" alt="Angela Magalhães, fundadora da In Foco Soluções" onerror="this.remove()"></div>
+  <div class="foto"><span>Foto do banner (hero.jpg)</span><picture><source media="(max-width:1040px)" srcset="fotos/hero-celular.jpg"><img src="fotos/hero.jpg" alt="Angela Magalhães, fundadora da In Foco Soluções" onerror="this.parentNode.remove()"></picture></div>
   <div class="hero-in">
     <div class="rotulo">Planejamento para grandes conquistas</div>
     <h1>Seu próximo<br>imóvel ou veículo<br>começa com um<br>bom planejamento.</h1>
