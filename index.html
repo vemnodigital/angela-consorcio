@@ -95,7 +95,7 @@ ul{list-style:none;padding:0}
 .card p{font-size:16px;line-height:1.55;color:var(--texto);margin-bottom:24px}
 
 /* seguros */
-.seguros{padding:var(--sec) var(--gutter);background:var(--creme2)}
+.seguros{padding:var(--sec) var(--gutter);background:var(--creme)}
 .seg-painel{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px 64px;padding:clamp(40px,5vw,72px) clamp(28px,5vw,80px);border-radius:28px;background:linear-gradient(120deg,#f6e7c4 0,#efd8a4 55%,#e7c985 100%);color:var(--tinta)}
 .seg-painel::before,.seg-painel::after{content:"";position:absolute;border:1px solid rgba(158,111,23,.25);border-radius:50%;pointer-events:none}
 .seg-painel::before{width:420px;aspect-ratio:1;right:-120px;top:-180px}
@@ -175,6 +175,23 @@ ul{list-style:none;padding:0}
 .difs .circ{display:flex;align-items:center;justify-content:center;flex:none;width:46px;height:46px;border:1.5px solid var(--ouro-linha);border-radius:50%;color:var(--ouro-escuro)}
 .difs .ic{font-size:22px}
 
+/* depoimentos */
+.depoimentos{padding:var(--sec) var(--gutter);background:var(--creme2)}
+.depo-cab{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;align-items:end;margin-bottom:44px}
+.depo-cab h2{margin-top:14px}
+.depo-cab p{font-size:17px;line-height:1.6;max-width:440px;justify-self:end}
+.depo-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.depo{display:flex;flex-direction:column;gap:18px;padding:30px 28px 26px;background:#fff;border:1px solid var(--linha);border-radius:22px;box-shadow:0 10px 30px rgba(11,31,58,.06)}
+.depo-topo{display:flex;justify-content:space-between;align-items:center}
+.depo-estrelas{color:var(--ouro2);font-size:19px;letter-spacing:3px}
+.depo-g{width:22px;height:22px}
+.depo blockquote{margin:0;flex:1;font:400 19px/1.5 var(--serif);color:var(--tinta)}
+.depo-autor{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--linha)}
+.depo-foto{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--creme2)}
+.depo-autor b{display:block;font-size:15px;color:var(--tinta)}
+.depo-autor small{font-size:13px;color:var(--suave)}
+.depo-dica{display:none}
+
 /* formulário */
 .contato{display:grid;grid-template-columns:58% 42%;min-height:482px}
 .form-box{background:var(--azul);color:#e6eaf0;padding:var(--sec) clamp(28px,4.5vw,72px) var(--sec) var(--gutter)}
@@ -192,7 +209,7 @@ ul{list-style:none;padding:0}
 .aceite input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--ouro2)}
 .aceite a{text-decoration:underline}
 .form-erro{margin-top:10px;min-height:20px;font-size:14px;font-weight:700;color:#f3c37a}
-.citacao{background:var(--creme2);padding:56px clamp(32px,5vw,88px);display:flex;flex-direction:column;justify-content:center}
+.citacao{background:var(--creme);padding:56px clamp(32px,5vw,88px);display:flex;flex-direction:column;justify-content:center}
 .citacao>svg{width:56px;height:44px;color:var(--ouro2);margin-bottom:20px}
 .citacao p{font:400 clamp(30px,2.9vw,44px)/1.18 var(--serif);color:var(--tinta);max-width:460px}
 .citacao hr{width:64px;height:4px;margin:28px 0 0;border:0;background:var(--ouro2)}
@@ -201,7 +218,7 @@ ul{list-style:none;padding:0}
 .btn-linha{background:transparent;color:var(--tinta);border:1.5px solid var(--tinta)}
 
 /* perguntas */
-.faq{display:grid;grid-template-columns:320px 1fr;gap:0 56px;padding:var(--sec) var(--gutter);background:var(--creme)}
+.faq{display:grid;grid-template-columns:320px 1fr;gap:0 56px;padding:var(--sec) var(--gutter);background:var(--creme2)}
 .faq h2{font-size:clamp(34px,3vw,46px);margin-top:14px}
 .faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .faq-col{padding-left:30px;border-left:1px solid var(--linha)}
@@ -211,7 +228,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";flex:none;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--ouro-linha);border-radius:50%;color:var(--ouro-escuro);font-size:18px;font-weight:500;line-height:1}
 details[open] summary::after{content:"−"}
 details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
-.aviso{grid-column:2;margin:32px 0 0 30px;padding:20px 24px;background:var(--creme2);border-radius:10px;font-size:13.5px;line-height:1.5}
+.aviso{grid-column:2;margin:32px 0 0 30px;padding:20px 24px;background:var(--creme);border-radius:10px;font-size:13.5px;line-height:1.5}
 .aviso b{display:block;color:var(--tinta);margin-bottom:2px}
 
 /* rodapé */
@@ -248,6 +265,9 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .menu a:not(.btn){display:none}
 }
 @media (max-width:1040px){
+  .depo-cab{grid-template-columns:1fr}
+  .depo-cab p{justify-self:start}
+  .depo-lista{grid-template-columns:1fr 1fr}
   .hero{min-height:0;display:block}
   .hero .foto{position:relative;inset:auto;left:auto;width:100%;height:min(108vw,640px);box-shadow:0 5px 0 0 var(--ouro2);-webkit-mask-image:none;mask-image:none}
   .hero .foto img{object-position:50% 20%}
@@ -280,6 +300,12 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .faq h2{margin-bottom:14px}
 }
 @media (max-width:640px){
+  .depo-lista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(var(--gutter) * -1);padding:4px var(--gutter) 18px;scroll-padding:0 var(--gutter);scrollbar-width:none}
+  .depo-lista::-webkit-scrollbar{display:none}
+  .depo{flex:0 0 84%;scroll-snap-align:start;padding:26px 22px 22px}
+  .depo blockquote{font-size:18px}
+  .depo-dica{display:block;margin-top:6px;font-size:13.5px;font-weight:700;color:var(--ouro-escuro)}
+  .depo-cab{margin-bottom:28px}
   body{font-size:16px}
   h2 br{display:none}
   .topo{min-height:80px;gap:12px}
@@ -512,6 +538,49 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
     </ul>
     <a class="btn" href="https://wa.me/5531971500909" target="_blank" rel="noopener"><svg class="ic"><use href="#whats"/></svg>Falar com a Angela</a>
   </div>
+</section>
+
+<section class="depoimentos" id="depoimentos">
+  <div class="depo-cab">
+    <div>
+      <div class="rotulo">Depoimentos</div>
+      <h2>O que dizem os clientes <br>da In Foco.</h2>
+    </div>
+    <p>Avaliações reais publicadas no perfil da In Foco Soluções no Google.</p>
+  </div>
+  <ul class="depo-lista">
+      <li class="depo">
+        <div class="depo-topo"><span class="depo-estrelas" aria-label="5 de 5 estrelas">★★★★★</span><svg class="depo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.3 5.7c4.3-4 7-9.8 7-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.3-5.7c-2.1 1.4-4.9 2.3-8.6 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div>
+        <blockquote>A In Foco, por meio da Angela, têm minha total confiança há quase 15 anos. Sou cliente de consórcio e já estou na…</blockquote>
+        <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/joyce.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Joyce Valadares</b><small>Avaliação no Google</small></span></div>
+      </li>
+      <li class="depo">
+        <div class="depo-topo"><span class="depo-estrelas" aria-label="5 de 5 estrelas">★★★★★</span><svg class="depo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.3 5.7c4.3-4 7-9.8 7-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.3-5.7c-2.1 1.4-4.9 2.3-8.6 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div>
+        <blockquote>Excelente corretora! Realizei o meu sonho através do consórcio que adquiri com a Angela. Destaque para o planejamento e a transparência em todo o processo. Muito obrigada!</blockquote>
+        <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/luciana.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Luciana Horta Santos</b><small>Avaliação no Google</small></span></div>
+      </li>
+      <li class="depo">
+        <div class="depo-topo"><span class="depo-estrelas" aria-label="5 de 5 estrelas">★★★★★</span><svg class="depo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.3 5.7c4.3-4 7-9.8 7-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.3-5.7c-2.1 1.4-4.9 2.3-8.6 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div>
+        <blockquote>Melhor corretora de seguros e consórcio! Ótimo atendimento, especializado. Fui contemplada no consórcio, e fui super bem atendida e auxiliada.</blockquote>
+        <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/tatiana.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Tatiana Pietra</b><small>Avaliação no Google</small></span></div>
+      </li>
+      <li class="depo">
+        <div class="depo-topo"><span class="depo-estrelas" aria-label="5 de 5 estrelas">★★★★★</span><svg class="depo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.3 5.7c4.3-4 7-9.8 7-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.3-5.7c-2.1 1.4-4.9 2.3-8.6 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div>
+        <blockquote>Excelente atendimento! Angela me atendeu super bem, com muita atenção, transparência e profissionalismo. As opções foram…</blockquote>
+        <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/layane.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Layane Baêta</b><small>Avaliação no Google</small></span></div>
+      </li>
+      <li class="depo">
+        <div class="depo-topo"><span class="depo-estrelas" aria-label="5 de 5 estrelas">★★★★★</span><svg class="depo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.3 5.7c4.3-4 7-9.8 7-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.3-5.7c-2.1 1.4-4.9 2.3-8.6 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div>
+        <blockquote>Profissional impecável! Fiz minha carta de crédito com ela e tive uma excelente experiência em todo o processo. Muito…</blockquote>
+        <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/netely.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Netely Jullie Santos</b><small>Avaliação no Google</small></span></div>
+      </li>
+      <li class="depo">
+        <div class="depo-topo"><span class="depo-estrelas" aria-label="5 de 5 estrelas">★★★★★</span><svg class="depo-g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.3 5.7c4.3-4 7-9.8 7-17z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.8-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.3-5.7c-2.1 1.4-4.9 2.3-8.6 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg></div>
+        <blockquote>Atendimento maravilhoso, claro, com segurança!!! Amei e super indico!!!!</blockquote>
+        <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/ana.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Ana P.</b><small>Avaliação no Google</small></span></div>
+      </li>
+  </ul>
+  <p class="depo-dica" aria-hidden="true">Deslize para ver mais →</p>
 </section>
 
 <section class="contato" id="contato">
