@@ -592,6 +592,7 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
     <h2>Vamos planejar <br>sua próxima conquista?</h2>
     <p>Preencha seus dados e receba atendimento para avaliar as opções disponíveis.</p>
     <form id="form" novalidate>
+      <input name="site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
       <div class="form-grid">
         <input name="nome" type="text" placeholder="Nome completo" aria-label="Nome completo" autocomplete="name" required>
         <input name="whatsapp" type="tel" placeholder="WhatsApp (com DDD)" aria-label="WhatsApp com DDD" autocomplete="tel-national" inputmode="numeric" maxlength="15" required>
@@ -737,6 +738,8 @@ form.addEventListener('submit', e => {
     'Crédito: ' + f.credito.value,
     'Parcela: ' + f.parcela.value
   ].join('\n');
+  // Manda uma cópia para o e-mail da Angela; se falhar, o WhatsApp abre do mesmo jeito
+  fetch('enviar.php', { method: 'POST', body: new FormData(form), keepalive: true }).catch(() => {});
   window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
 
