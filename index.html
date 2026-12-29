@@ -190,7 +190,6 @@ ul{list-style:none;padding:0}
 .depo-foto{flex:none;width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--creme2)}
 .depo-autor b{display:block;font-size:15px;color:var(--tinta)}
 .depo-autor small{font-size:13px;color:var(--suave)}
-.depo-dica{display:none}
 
 /* formulário */
 .contato{display:grid;grid-template-columns:58% 42%;min-height:482px}
@@ -300,11 +299,9 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
   .faq h2{margin-bottom:14px}
 }
 @media (max-width:640px){
-  .depo-lista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(var(--gutter) * -1);padding:4px var(--gutter) 18px;scroll-padding:0 var(--gutter);scrollbar-width:none}
-  .depo-lista::-webkit-scrollbar{display:none}
-  .depo{flex:0 0 84%;scroll-snap-align:start;padding:26px 22px 22px}
+  .depo-lista{grid-template-columns:1fr;gap:16px}
+  .depo{padding:26px 22px 22px}
   .depo blockquote{font-size:18px}
-  .depo-dica{display:block;margin-top:6px;font-size:13.5px;font-weight:700;color:var(--ouro-escuro)}
   .depo-cab{margin-bottom:28px}
   body{font-size:16px}
   h2 br{display:none}
@@ -580,7 +577,6 @@ details p{padding:0 4px 16px;font-size:15px;line-height:1.5;color:var(--texto)}
         <div class="depo-autor"><img class="depo-foto" src="fotos/depoimentos/ana.png?v=202612271236" alt="" width="42" height="42" loading="lazy" decoding="async"><span><b>Ana P.</b><small>Avaliação no Google</small></span></div>
       </li>
   </ul>
-  <p class="depo-dica" aria-hidden="true">Deslize para ver mais →</p>
 </section>
 
 <section class="contato" id="contato">
